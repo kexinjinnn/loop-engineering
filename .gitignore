@@ -1,0 +1,5 @@
+# If you copy templates/ into a project and run in place, keep run data out of git.
+state/
+ref/
+*.out
+*.log
