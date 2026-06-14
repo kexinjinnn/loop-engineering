@@ -19,6 +19,7 @@ or harness, not endorsements of any one stack.
 | File | What it is |
 |---|---|
 | [`GUIDE.md`](GUIDE.md) | The guide. The mental model, the anatomy of a reliable loop, why the verifier matters most, loop types, failure modes, and the context/cost layer. Cited inline. |
+| [`WHY-NOT-JUST-LOOP.md`](WHY-NOT-JUST-LOOP.md) | Regular agent-in-a-loop vs. engineered loop, side by side — and why "just set a target" or a self-chosen check (the proxy-verifier trap) isn't the same thing. |
 | [`CHECKLIST.md`](CHECKLIST.md) | A one-page pre-flight checklist for any loop you're about to build. |
 | [`SOURCES.md`](SOURCES.md) | Annotated bibliography for every `[n]` citation in the guide. |
 | [`templates/`](templates/) | Fill-in-the-blank scaffolding: an `AGENTS.md` template, a loop config (with budgets), build/verify scripts, a read-only evaluator agent, and a multi-session handoff log. |

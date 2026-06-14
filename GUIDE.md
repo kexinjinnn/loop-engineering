@@ -29,6 +29,10 @@ important property of this loop is that the model **gains ground truth from the
 environment at each step** (tool results, code execution, actual state) to assess
 its progress, rather than trusting its own self-report [1][2].
 
+> New to this? [`WHY-NOT-JUST-LOOP.md`](WHY-NOT-JUST-LOOP.md) contrasts a plain
+> agent-in-a-loop with an engineered loop side by side — and shows why "just set a
+> target" or a self-chosen check isn't the same thing.
+
 **Use an agent loop only when you need one.** The key architectural distinction
 is between a *workflow* — LLMs and tools orchestrated through predefined code
 paths — and an *agent* — a system where the model dynamically directs its own
